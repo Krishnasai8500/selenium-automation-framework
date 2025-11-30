@@ -1,0 +1,20 @@
+# Build and temp directories
+target/
+test-output/
+screenshots/
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Maven specific
+.mvn/
+.settings/
